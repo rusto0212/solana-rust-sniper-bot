@@ -61,11 +61,6 @@ src/
 └── main.rs
 ```
 ---
-## Trial Versions
-
-### **Solana PumpRay Sniper (Trial)**  
-> 🗂️ [solana-pumpray-sniper(trial).zip](https://github.com/user-attachments/files/19416260/solana-pumpray-sniper.trial.zip)
-
 **Strategy Details:**
 - **Entry Trigger:** Monitor user purchases of the new tokens on Dex; execute a buy order upon detection.
 - **Exit Trigger:** Monitor user sales of tokens by checking tp/sl; execute a sell order upon detection.
@@ -101,6 +96,5 @@ SL=0.5 #50 percentage
 
 - Detect: https://solscan.io/tx/5o7ajnZ9CRf7FBYEvydu8vapJJDWtKCvRFiTUBmbeu2FmmDhAQQy3c9YFFhpTucr2SZcrf2aUsDanEVjYgwN9kBc
 - Bought: https://solscan.io/tx/3vgim3MwJsdtahXqfW2DrzTAWpVQ8EUTed2cjzHuqxSfUpfp72mgzZhiVosWaCUHdqJTDHpQaYh5xN7rkHGmzqWv
-- Dexscreener: https://dexscreener.com/solana/A1zZXCq2DmqwVD4fLDzmgQ3ceY6LQnMBVokejqnHpump
 
 
